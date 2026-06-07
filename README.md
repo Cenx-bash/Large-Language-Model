@@ -1,5 +1,89 @@
 # Java LLM Framework
 
+Java LLM Framework is a high-performance, JVM-native Large Language Model platform designed to bring production-grade AI training and inference to Java ecosystems. It enables developers and organizations to build, train, fine-tune, and deploy transformer-based language models without relying on Python-heavy ML stacks.
+
+## Mission
+To make large language model development accessible, scalable, and production-ready within the Java ecosystem while maintaining performance comparable to modern deep learning frameworks.
+
+## What We Build
+A full-stack AI system consisting of:
+- A custom tensor computation engine optimized for JVM performance
+- A transformer neural network implementation from scratch
+- A scalable training and inference pipeline
+- A tokenizer suite compatible with modern LLM standards
+- A production API layer for real-world deployment
+
+## Core Product
+A modular LLM framework capable of:
+- Pretraining transformer models on large datasets
+- Fine-tuning models using LoRA and QLoRA
+- Running low-latency inference and chat applications
+- Deploying models via REST and WebSocket APIs
+- Supporting quantized and distributed execution
+
+## Key Features
+- Transformer architecture (GPT-style, encoder-decoder, MoE)
+- Multi-head attention with KV caching
+- Rotary positional embeddings (RoPE)
+- Mixed precision training (FP32/FP16/BF16/INT8/INT4)
+- Advanced sampling (top-k, top-p, beam search, temperature control)
+- Distributed training support (data + tensor parallelism)
+- GPU acceleration via CUDA and ONNX Runtime
+- High-performance JVM tensor engine with SIMD optimization
+- Streaming inference for real-time applications
+
+## Architecture
+The system is built as a multi-module JVM platform:
+- Core Engine: tensor operations, memory management, autodiff
+- Tokenizer Module: BPE, SentencePiece, WordPiece support
+- Transformer Module: attention, embeddings, feed-forward layers
+- Training Module: optimizers, schedulers, distributed training
+- Inference Module: decoding, caching, quantization
+- Dataset Module: streaming loaders for large-scale corpora
+- API Layer: Spring Boot REST + WebSocket services
+- CLI Tooling: local model interaction and debugging utilities
+
+## Technology Stack
+- Java 21+
+- Maven multi-module build system
+- Spring Boot (API layer)
+- OpenTelemetry + Micrometer (observability)
+- CUDA / ONNX Runtime (hardware acceleration)
+- JVM Vector API (SIMD optimization)
+- Optional GraalVM support for native builds
+
+## Performance Focus
+This framework is designed for:
+- Low-latency token generation
+- High-throughput inference pipelines
+- Memory-efficient tensor operations
+- Scalable distributed training systems
+- Reduced garbage collection overhead
+
+## Target Use Cases
+- Enterprise AI assistants
+- On-premise LLM deployments
+- Edge AI applications
+- Research and experimentation in JVM environments
+- AI-powered backend services in Java ecosystems
+
+## Roadmap
+- Flash Attention implementation
+- Multi-node distributed training cluster support
+- Vulkan compute backend exploration
+- Advanced quantization (GGUF-native optimization)
+- Reinforcement Learning from Human Feedback (RLHF)
+- Java-native model hub ecosystem
+
+## Getting Started
+Clone and build the project using Maven, then run the API server or CLI tool for local inference and experimentation. The system supports both training from scratch and loading pre-trained checkpoints.
+
+## Vision
+To become the leading JVM-based machine learning infrastructure for large-scale AI systems, enabling enterprises to run modern LLMs without Python dependency stacks.
+
+## License
+MIT License# Java LLM Framework
+
 Java LLM Framework is a production-grade Large Language Model system written in Java 21+ designed for training, fine-tuning, inference, and research experimentation of transformer-based models in a fully Java-native environment. It is built as a modular deep learning stack similar in concept to PyTorch + Hugging Face Transformers but optimized for Java performance and JVM-based deployment.
 
 ## Overview
